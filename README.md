@@ -1,61 +1,60 @@
 ⌁ SangSenimanWartefak
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080816,50:7027FF,100:00D9FF&height=180&section=header&text=SangSenimanWartefak&fontSize=36&fontColor=FFFFFF&animation=fadeIn" width="100%"/>DIGITAL SECURITY RESEARCHER
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080816,45:5416B8,100:00D9FF&height=190&section=header&text=SangSenimanWartefak&fontSize=36&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%"/><br><img src="https://img.shields.io/badge/DIGITAL-SECURITY%20RESEARCH-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/IDENTITY-SANGSENIMANWARTEFAK-8B5CF6?style=for-the-badge"/><br><br>
 
-<img src="https://img.shields.io/badge/IDENTITY-SANGSENIMANWARTEFAK-7B2CFF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00C98D?style=for-the-badge"/>"RESEARCH // DEVELOP // EXPLORE"
+CYBERSECURITY RESEARCHER · PYTHON DEVELOPER
+
+"THINK DIGITAL // BUILD DIFFERENT // STAY CURIOUS"
 
 </div>---
 
-<img src="https://img.shields.io/badge/01-ABOUT%20ME-00D9FF?style=flat-square"/>
+<div align="center"><img src="https://img.shields.io/badge/01-ABOUT%20ME-00D9FF?style=flat-square"/>
 
-class Researcher:
-    def __init__(self):
-        self.name = "SangSenimanWartefak"
-        self.role = "Digital Security Researcher"
-        self.language = ["Python"]
-        self.environment = ["Linux", "Termux"]
-        self.focus = [
-            "Cybersecurity",
-            "WordPress Security",
-            "Vulnerability Research"
-        ]
+</div>Hello! I'm SangSenimanWartefak.
 
-    def status(self):
-        return "Always Learning..."
+An independent digital security enthusiast interested in cybersecurity, WordPress security research, Python development, and exploring technology.
 
-<img src="https://img.shields.io/badge/02-TECH%20STACK-9B5CFF?style=flat-square"/>
-
-<div align="center"><img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode&theme=dark"/></div><img src="https://img.shields.io/badge/03-RESEARCH%20INTEREST-00FF9C?style=flat-square"/>
+My interests:
 
 - ⚡ Cybersecurity Research
-- ⌁ WordPress Security
+- 🔐 WordPress Security
+- 💻 Python Development
+- 🐧 Linux & Termux
 - ◈ Vulnerability Analysis
-- ⌘ Python Development
-- ▣ Linux & Termux
 
-<img src="https://img.shields.io/badge/04-CURRENT%20FOCUS-00D9FF?style=flat-square"/>
+---
 
-Research:
-  - Security Analysis
-  - WordPress Research
-  - Python Development
-  - Digital Exploration
+<div align="center"><img src="https://img.shields.io/badge/02-TECHNOLOGIES-9B5CFF?style=flat-square"/>
 
-Mindset: Always Learning
-Mission: Knowledge & Innovation
+<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode&theme=dark" /></div>---
 
-<img src="https://img.shields.io/badge/05-CONNECT-9B5CFF?style=flat-square"/>
+<div align="center"><img src="https://img.shields.io/badge/03-CURRENT%20FOCUS-00FF9C?style=flat-square"/>
 
-<div align="center"><a href="https://github.com/SangSenimanWartefak">
-<img src="https://img.shields.io/badge/GITHUB-SangSenimanWartefak-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a></div>---
+<img src="https://img.shields.io/badge/LEARNING-PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORING-CYBERSECURITY-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/BUILDING-DIGITAL%20PROJECTS-00D9FF?style=flat-square"/></div>---
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:7027FF,100:080816&height=110&section=footer" width="100%"/>⌁ SANGSENIMANWARTEFAK ⌁
+<div align="center"><img src="https://img.shields.io/badge/04-RESEARCH%20IDENTITY-FF3D71?style=flat-square"/>
 
-"DIGITAL MIND // ENDLESS EXPLORATION"
+SANGSENIMANWARTEFAK
 
-<sub>RESEARCH • CREATE • INNOVATE</sub>
+"DIGITAL SECURITY RESEARCH"
+
+"WORDPRESS // PYTHON // LINUX"
+
+</div>---
+
+<div align="center"><img src="https://img.shields.io/badge/05-CONNECT-9B5CFF?style=flat-square"/>
+
+<a href="https://github.com/SangSenimanWartefak">
+<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-181717?style=for-the-badge&logo=github"/>
+</a><br><br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:5416B8,100:080816&height=120&section=footer" width="100%"/>⌁ SangSenimanWartefak ⌁
+
+"RESEARCH • CREATE • INNOVATE"
+
+<sub>DIGITAL MIND // ENDLESS EXPLORATION</sub>
 
 </div>
