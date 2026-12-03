@@ -1,60 +1,66 @@
-⌁ SangSenimanWartefak
+<!-- SANGSENIMANWARTEFAK // PROFILE README --><div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080816,40:4010A0,100:00D9FF&height=200&section=header&text=SangSenimanWartefak&fontSize=36&fontColor=FFFFFF&animation=fadeIn" width="100%"/><img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=700&size=16&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=DIGITAL+SECURITY+RESEARCHER;PYTHON+DEVELOPER;WORDPRESS+SECURITY+RESEARCH;WELCOME+TO+MY+DIGITAL+WORLD"/><br/><img src="https://img.shields.io/badge/IDENTITY-SANGSENIMANWARTEFAK-7B2CFF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STATUS-ONLINE-00C98D?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-CYBERSECURITY-00D9FF?style=for-the-badge"/></div>---
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:080816,45:5416B8,100:00D9FF&height=190&section=header&text=SangSenimanWartefak&fontSize=36&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" width="100%"/><br><img src="https://img.shields.io/badge/DIGITAL-SECURITY%20RESEARCH-00D9FF?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/IDENTITY-SANGSENIMANWARTEFAK-8B5CF6?style=for-the-badge"/><br><br>
+<div align="center"><span>◈ ABOUT ME</span>
 
-CYBERSECURITY RESEARCHER · PYTHON DEVELOPER
+</div>Hello, I'm SangSenimanWartefak.
 
-"THINK DIGITAL // BUILD DIFFERENT // STAY CURIOUS"
+An independent digital security enthusiast passionate about technology, cybersecurity, Python development, and WordPress security research.
 
-</div>---
+<img src="https://img.shields.io/badge/01-TECH%20STACK-00D9FF?style=flat-square"/>
 
-<div align="center"><img src="https://img.shields.io/badge/01-ABOUT%20ME-00D9FF?style=flat-square"/>
-
-</div>Hello! I'm SangSenimanWartefak.
-
-An independent digital security enthusiast interested in cybersecurity, WordPress security research, Python development, and exploring technology.
-
-My interests:
+<div align="center"><img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode&theme=dark"/></div><img src="https://img.shields.io/badge/02-RESEARCH%20INTEREST-9B5CFF?style=flat-square"/>
 
 - ⚡ Cybersecurity Research
 - 🔐 WordPress Security
+- ◈ Vulnerability Analysis
 - 💻 Python Development
 - 🐧 Linux & Termux
-- ◈ Vulnerability Analysis
+- ⌘ Digital Exploration
 
----
+<img src="https://img.shields.io/badge/03-CURRENT%20ACTIVITY-00FF9C?style=flat-square"/>
 
-<div align="center"><img src="https://img.shields.io/badge/02-TECHNOLOGIES-9B5CFF?style=flat-square"/>
+class DigitalResearcher:
+    name = "SangSenimanWartefak"
 
-<img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,vscode&theme=dark" /></div>---
+    interests = [
+        "Cybersecurity",
+        "Python Development",
+        "WordPress Research",
+        "Linux Exploration"
+    ]
 
-<div align="center"><img src="https://img.shields.io/badge/03-CURRENT%20FOCUS-00FF9C?style=flat-square"/>
+    motto = "Knowledge Has No Limits"
 
-<img src="https://img.shields.io/badge/LEARNING-PYTHON-3776AB?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/EXPLORING-CYBERSECURITY-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/BUILDING-DIGITAL%20PROJECTS-00D9FF?style=flat-square"/></div>---
+    def status(self):
+        return "Keep Learning. Keep Building."
 
-<div align="center"><img src="https://img.shields.io/badge/04-RESEARCH%20IDENTITY-FF3D71?style=flat-square"/>
+<img src="https://img.shields.io/badge/04-MY%20MISSION-00D9FF?style=flat-square"/>
 
-SANGSENIMANWARTEFAK
 
-"DIGITAL SECURITY RESEARCH"
+[01] LEARN       -> Understand technology
 
-"WORDPRESS // PYTHON // LINUX"
+[02] RESEARCH    -> Explore digital systems
 
-</div>---
+[03] DEVELOP     -> Build useful projects
 
-<div align="center"><img src="https://img.shields.io/badge/05-CONNECT-9B5CFF?style=flat-square"/>
+[04] SECURE      -> Promote digital security
 
-<a href="https://github.com/SangSenimanWartefak">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW%20MY%20JOURNEY-181717?style=for-the-badge&logo=github"/>
-</a><br><br>
+<img src="https://img.shields.io/badge/05-CONNECT-9B5CFF?style=flat-square"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:5416B8,100:080816&height=120&section=footer" width="100%"/>⌁ SangSenimanWartefak ⌁
+<div align="center"><a href="https://github.com/SangSenimanWartefak">
+<img src="https://img.shields.io/badge/GITHUB-SangSenimanWartefak-181717?style=for-the-badge&logo=github"/>
+</a><br/><br/>
 
-"RESEARCH • CREATE • INNOVATE"
+<img src="https://komarev.com/ghpvc/?username=SangSenimanWartefak&label=PROFILE%20VIEWS&color=7B2CFF&style=flat-square"/></div>---
 
-<sub>DIGITAL MIND // ENDLESS EXPLORATION</sub>
+<div align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:4010A0,100:080816&height=130&section=footer" width="100%"/>⌁ SANGSENIMANWARTEFAK
+
+"RESEARCH // CREATE // INNOVATE"
+
+DIGITAL MIND • ENDLESS EXPLORATION
+
+<sub>INDEPENDENT DIGITAL SECURITY RESEARCH</sub>
 
 </div>
